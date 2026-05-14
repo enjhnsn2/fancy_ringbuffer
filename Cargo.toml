@@ -1,0 +1,13 @@
+[package]
+name = "ringbuffer_advanced"
+version = "0.1.0"
+edition = "2024"
+
+[package.metadata.flux]
+enabled = true
+check_overflow = "lazy"
+
+[dependencies]
+flux-rs = { path = "../flux/lib/flux-rs" }
+flux-core = { path = "../flux/lib/flux-core" }
+
